@@ -37,37 +37,10 @@ Specialize in Ethical Hacking and Penetration Testing
 
 I'm currently focused on:
 
-- Building my GitHub portfolio
 - Learning Git & GitHub
-- Preparing for Harvard's CS50
+- Preparing for relevant courses
 - Exploring Python and Linux
 - Preparing for a Computer Science degree in 2028
-
----
-
-##  Learning Roadmap
-
-### Harvard
-- CS50: Introduction to Computer Science
-
-### MIT
-- Introduction to Computer Science and Programming Using Python
-
-### Cybersecurity
-- TryHackMe
-- Linux Fundamentals
-- Networking Fundamentals
-
----
-
-##  Technologies I'm Learning
-
-- Python
-- Git
-- GitHub
-- Linux
-- SQL
-- Computer Science Fundamentals
 
 ---
 
