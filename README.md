@@ -1,4 +1,4 @@
-# Hi, I'm Caitlynn!👋
+# Hi, I'm Caitlynn!
 
 ### Aspiring Computer Scientist | Interested in Cybersecurity
 
@@ -11,7 +11,7 @@
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
 Welcome to my GitHub!
 
@@ -23,7 +23,7 @@ My long-term goal is to become a **Cybersecurity Data Analyst** before specializ
 
 ---
 
-## 🎯 Career Goal
+##  Career Goal
 
 Build a strong Computer Science foundation
 Develop strong programming skills
@@ -33,7 +33,7 @@ Specialize in Ethical Hacking and Penetration Testing
 
 ---
 
-## 🌱 Current Focus
+##  Current Focus
 
 I'm currently focused on:
 
@@ -45,7 +45,7 @@ I'm currently focused on:
 
 ---
 
-## 📚 Learning Roadmap
+##  Learning Roadmap
 
 ### Harvard
 - CS50: Introduction to Computer Science
@@ -60,7 +60,7 @@ I'm currently focused on:
 
 ---
 
-## 🛠️ Technologies I'm Learning
+##  Technologies I'm Learning
 
 - Python
 - Git
@@ -71,7 +71,7 @@ I'm currently focused on:
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm always happy to connect with students, developers, and cybersecurity professionals who enjoy learning and sharing knowledge.
 
